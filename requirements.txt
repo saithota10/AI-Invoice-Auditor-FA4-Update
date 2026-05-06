@@ -1,0 +1,43 @@
+# Core Frameworks
+langgraph
+langchain
+langchain-aws
+litellm
+pydantic
+
+# Google ADK (Dual-Framework Support)
+google-adk
+
+# Observability
+langfuse
+
+# Backend & API
+fastapi
+uvicorn
+
+# Frontend & Dashboard
+streamlit
+
+# Document Parsing & OCR
+pdfplumber
+python-docx
+pytesseract
+pillow
+
+# Translation & NLP
+transformers
+torch
+sentencepiece
+langdetect
+sacremoses
+
+# Vector Database & Embeddings
+faiss-cpu
+sentence-transformers
+numpy
+
+# Utilities
+pyyaml
+watchdog
+python-dateutil
+requests
